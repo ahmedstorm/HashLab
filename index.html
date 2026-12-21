@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>HashLab</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="panel">
+            <header class="top">
+                <h1>HashLab</h1>
+                <span id="status" class="status">idle</span>
+            </header>
+
+            <div class="field">
+                <label for="pw">Password</label>
+                <div class="input-row">
+                    <input id="pw" type="password" autocomplete="off" spellcheck="false" placeholder="Type a password...">
+                    <button id="toggle" type="button">Show</button>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <div class="k">Length</div>
+                    <div class="v" id="lenVal">0 chars</div>
+                </div>
+                <div class="stat">
+                    <div class="k">Pool</div>
+                    <div class="v" id="poolVal">0 chars</div>
+                    <div class="s" id="groupsVal">—</div>
+                </div>
+                <div class="stat">
+                    <div class="k">Entropy</div>
+                    <div class="v" id="entVal">0 bits</div>
+                </div>
+                <div class="stat">
+                    <div class="k">Crack time</div>
+                    <div class="v" id="timeVal">—</div>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="hash">Hash</label>
+                <select id="hash">
+                    <option value="md5">MD5 — very fast</option>
+                    <option value="sha256">SHA-256 — fast</option>
+                    <option value="bcrypt">bcrypt — slow</option>
+                    <option value="argon2">Argon2id — very slow</option>
+                </select>
+            </div>
+
+            <section class="cmp">
+                <h2>Compare</h2>
+                <table>
+                    <thead>
+                        <tr><th>Type</th><th>Entropy</th><th>Crack time</th></tr>
+                    </thead>
+                    <tbody id="cmpBody"></tbody>
+                </table>
+            </section>
+
+            <section class="gen">
+                <h2>Generate</h2>
+                <div class="gen-row">
+                    <select id="genType">
+                        <option value="password">Password</option>
+                        <option value="passphrase">Passphrase</option>
+                    </select>
+                    <select id="genLen"></select>
+                    <button id="genBtn" type="button">Generate</button>
+                </div>
+                <div class="gen-out" id="genOut">—</div>
+            </section>
+
+            <p class="note">Estimate only — not a real benchmark.</p>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
